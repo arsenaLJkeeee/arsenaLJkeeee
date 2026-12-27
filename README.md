@@ -44,7 +44,42 @@ REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 
 ### QA & AI Toolbox
 
-Test design / planning · Regression testing · AI / GenAI · CI/CD · Agile · Python · SQL · API testing · E2E testing · Selenium · Playwright · Jira · REST APIs · Test automation frameworks · Java · Postman · Manual QA · Performance / load testing · JavaScript · Integration testing · Git · Cypress · Jenkins · TypeScript · GitHub Actions · AWS · Test coverage · Azure DevOps · Docker · Linux · BDD / Cucumber · C# / .NET · pytest · JMeter · AI agents / agentic workflows · Kubernetes · LLMs · SOAP / SoapUI · Appium · GitLab CI · AI-assisted test automation · Failure analysis · PostgreSQL · REST Assured · ETL · Kafka · ML · TestRail · GitHub Copilot · Traceability · Contract testing · Locust · Claude Code · Flaky tests · Grafana · OpenAPI / Swagger · AI / LLM evaluation · Cursor · GCP · Zephyr · Databricks · JUnit · Xray · Allure · ChatGPT · MCP · Oracle · TestNG · Tosca · Gatling · Guardrails · OpenAI Codex · Prometheus · AI-generated tests / test data · CircleCI · Flutter · Hallucination checks · NUnit · Redis · TeamCity · UFT · GraphQL · Insomnia · Prompt engineering · Qase · RAG · xUnit · AI safety · API schema validation · AWS Bedrock · Bamboo · Espresso · Golden datasets · Grounding · HTTPX · IDocs · MSTest · OData · Prompt testing / robustness · ReportPortal · Selenide · Self-healing tests · Squish · TestComplete · TQL · WebdriverIO · AI inference · AWS CodePipeline · BGP · Conversational AI · GTest · LLM-as-a-judge · NL-to-SQL · NLP · Pact · Patrol · pyATS · Ranorex · RestSharp · SDD · Test isolation · XCUITest
+Test design / planning · Regression testing · AI / GenAI · CI/CD · Agile · Python
+
+SQL · API testing · E2E testing · Selenium · Playwright · Jira
+
+<details>
+<summary>More tools and practices</summary>
+
+REST APIs · Test automation frameworks · Java · Postman · Manual QA · Performance / load testing · JavaScript · Integration testing
+
+Git · Cypress · Jenkins · TypeScript · GitHub Actions · AWS · Test coverage · Azure DevOps
+
+Docker · Linux · BDD / Cucumber · C# / .NET · pytest · JMeter · AI agents / agentic workflows · Kubernetes
+
+LLMs · SOAP / SoapUI · Appium · GitLab CI · AI-assisted test automation · Failure analysis · PostgreSQL · REST Assured
+
+ETL · Kafka · ML · TestRail · GitHub Copilot · Traceability · Contract testing · Locust
+
+Claude Code · Flaky tests · Grafana · OpenAPI / Swagger · AI / LLM evaluation · Cursor · GCP · Zephyr
+
+Databricks · JUnit · Xray · Allure · ChatGPT · MCP · Oracle · TestNG
+
+Tosca · Gatling · Guardrails · OpenAI Codex · Prometheus · AI-generated tests / test data · CircleCI · Flutter
+
+Hallucination checks · NUnit · Redis · TeamCity · UFT · GraphQL · Insomnia · Prompt engineering
+
+Qase · RAG · xUnit · AI safety · API schema validation · AWS Bedrock · Bamboo · Espresso
+
+Golden datasets · Grounding · HTTPX · IDocs · MSTest · OData · Prompt testing / robustness · ReportPortal
+
+Selenide · Self-healing tests · Squish · TestComplete · TQL · WebdriverIO · AI inference · AWS CodePipeline
+
+BGP · Conversational AI · GTest · LLM-as-a-judge · NL-to-SQL · NLP · Pact · Patrol
+
+pyATS · Ranorex · RestSharp · SDD · Test isolation · XCUITest
+
+</details>
 
 ### GitHub activity
 
