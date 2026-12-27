@@ -1,6 +1,8 @@
 # Vladimir Borchevskiy
 
-**QA Automation Engineer** · Java, Selenide, API testing
+**QA Automation Engineer** · Python, Java, JavaScript, TypeScript · Playwright, Selenium, Cypress
+
+REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 
 **English** · C1 (Advanced)
 
