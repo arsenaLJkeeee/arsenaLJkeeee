@@ -1,6 +1,8 @@
 # Vladimir Borchevskiy
 
-**QA Automation Engineer** · Python, Java, JavaScript, TypeScript · Playwright, Selenium, Cypress
+**QA Automation Engineer · AI QA · LLM & RAG Evaluation**
+
+Python, Java, JavaScript, TypeScript · Playwright, Selenium, Cypress
 
 REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 
@@ -30,6 +32,15 @@ REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
   <a href="https://www.postgresql.org/"><img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" /></a>
   <a href="https://docs.qameta.io/allure-testops/"><img height="20" src="https://badgen.net/badge/Allure/TestOps/purple" alt="Allure TestOps" title="Allure TestOps" /></a>
 </p>
+
+### AI Quality Engineering
+
+- **RAG evaluation and retrieval regression testing.** Built checks for hybrid retrieval, ranking, irrelevant context, and context budgets. Ranked the expected QA summary first in 33/33 benchmark cases.
+- **LLM evaluation and output validation.** Built a Python pipeline with three LLM-as-a-judge checks, structured verdicts, and deterministic quality gates for generated content.
+- **AI agent testing.** Validated MCP integrations and shared context across Claude Code, OpenAI Codex, and Cursor.
+- **Speech AI evaluation.** Compared Russian ASR outputs against source audio, focusing on omissions, negation, and domain terminology.
+
+[![Claude Code](https://badgen.net/badge/Claude%20Code//D97757)](https://code.claude.com/docs) [![OpenAI Codex](https://badgen.net/badge/OpenAI%20Codex//222222)](https://openai.com/codex/) [![Cursor](https://badgen.net/badge/Cursor//353535)](https://cursor.com/) [![MCP](https://badgen.net/badge/MCP//4361A5)](https://modelcontextprotocol.io/) [![Ollama](https://badgen.net/badge/Ollama//353535)](https://ollama.com/)
 
 ### GitHub activity
 
