@@ -13,6 +13,6 @@ I build and maintain automated tests for web applications and APIs.
 
 **English** · C1 (Advanced)
 
-[Email](mailto:arsenaljkeeee10@gmail.com) · [Telegram](https://t.me/VladimirB14) · [GitHub activity](https://github.com/arsenaLJkeeee#contribution-activity)
+[Email](mailto:arsenaljkeeee10@gmail.com) · [Telegram](https://t.me/VladimirB14)
 
 ![Profile views](https://komarev.com/ghpvc/?username=arsenaLJkeeee&style=flat&color=2563eb)
