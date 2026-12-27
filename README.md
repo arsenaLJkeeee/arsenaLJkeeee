@@ -2,7 +2,7 @@
 
 **QA Automation Engineer · AI QA · LLM & RAG Evaluation**
 
-Python, Java, JavaScript, TypeScript · Playwright, Selenium, Cypress
+Python, Java, JavaScript, TypeScript · Playwright, Selenium, Selenide, Cypress
 
 REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 
