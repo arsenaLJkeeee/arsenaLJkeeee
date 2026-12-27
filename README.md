@@ -42,6 +42,46 @@ REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 
 [![Claude Code](https://badgen.net/badge/Claude%20Code/Agent/D97757)](https://code.claude.com/docs) [![OpenAI Codex](https://badgen.net/badge/OpenAI%20Codex/Agent/222222)](https://openai.com/codex/) [![Cursor](https://badgen.net/badge/Cursor/IDE/353535)](https://cursor.com/) [![MCP](https://badgen.net/badge/MCP/Protocol/4361A5)](https://modelcontextprotocol.io/) [![Ollama](https://badgen.net/badge/Ollama/Local%20LLMs/353535)](https://ollama.com/)
 
+### QA & AI keywords from job listings
+
+Frequency across 300 QA and adjacent job listings reviewed from my applications. Counts are unique listings with a mention, including mentions in requirements and product descriptions.
+
+Test design / planning (177) · Regression testing (135) · AI / GenAI (127) · CI/CD (111) · Agile (104) · Python (104) · SQL (101) · API testing (99) · E2E testing (95) · Selenium (87) · Playwright (79) · Jira (77) · REST APIs (76) · Test automation frameworks (75) · Java (63) · Postman (63) · Manual QA (62) · Performance / load testing (62) · JavaScript (59) · Integration testing (52)
+
+<details>
+<summary>Remaining keywords, ordered by frequency</summary>
+
+- **1** · AI inference, AWS CodePipeline, BGP, Conversational AI, GTest, LLM-as-a-judge, NL-to-SQL, NLP, Pact, Patrol, pyATS, Ranorex, RestSharp, SDD, Test isolation, XCUITest
+- **2** · AI safety, API schema validation, AWS Bedrock, Bamboo, Espresso, Golden datasets, Grounding, HTTPX, IDocs, MSTest, OData, Prompt testing / robustness, ReportPortal, Selenide, Self-healing tests, Squish, TestComplete, TQL, WebdriverIO
+- **3** · GraphQL, Insomnia, Prompt engineering, Qase, RAG, xUnit
+- **4** · AI-generated tests / test data, CircleCI, Flutter, Hallucination checks, NUnit, Redis, TeamCity, UFT
+- **5** · OpenAI Codex, Prometheus
+- **6** · Gatling, Guardrails
+- **7** · Allure, ChatGPT, MCP, Oracle, TestNG, Tosca
+- **8** · Databricks, JUnit, Xray
+- **9** · AI / LLM evaluation, Cursor, GCP, Zephyr
+- **10** · Claude Code, Flaky tests, Grafana, OpenAPI / Swagger
+- **11** · Contract testing, Locust
+- **12** · Traceability
+- **13** · GitHub Copilot
+- **16** · ETL, Kafka, ML, TestRail
+- **18** · PostgreSQL, REST Assured
+- **19** · AI-assisted test automation, Failure analysis
+- **20** · Appium, GitLab CI
+- **21** · SOAP / SoapUI
+- **22** · AI agents / agentic workflows, Kubernetes, LLMs
+- **23** · JMeter
+- **28** · BDD / Cucumber, C# / .NET, pytest
+- **29** · Azure DevOps, Docker, Linux
+- **30** · AWS, Test coverage
+- **33** · GitHub Actions
+- **44** · TypeScript
+- **47** · Jenkins
+- **49** · Cypress
+- **50** · Git
+
+</details>
+
 ### GitHub activity
 
 <p>
