@@ -40,7 +40,7 @@ REST API testing, Postman, SQL · CI/CD, Git, Jenkins · Jira
 - **AI agent testing.** Validated MCP integrations and shared context across Claude Code, OpenAI Codex, and Cursor.
 - **Speech AI evaluation.** Compared Russian ASR outputs against source audio, focusing on omissions, negation, and domain terminology.
 
-[![Claude Code](https://badgen.net/badge/Claude%20Code//D97757)](https://code.claude.com/docs) [![OpenAI Codex](https://badgen.net/badge/OpenAI%20Codex//222222)](https://openai.com/codex/) [![Cursor](https://badgen.net/badge/Cursor//353535)](https://cursor.com/) [![MCP](https://badgen.net/badge/MCP//4361A5)](https://modelcontextprotocol.io/) [![Ollama](https://badgen.net/badge/Ollama//353535)](https://ollama.com/)
+[![Claude Code](https://badgen.net/badge/Claude%20Code/Agent/D97757)](https://code.claude.com/docs) [![OpenAI Codex](https://badgen.net/badge/OpenAI%20Codex/Agent/222222)](https://openai.com/codex/) [![Cursor](https://badgen.net/badge/Cursor/IDE/353535)](https://cursor.com/) [![MCP](https://badgen.net/badge/MCP/Protocol/4361A5)](https://modelcontextprotocol.io/) [![Ollama](https://badgen.net/badge/Ollama/Local%20LLMs/353535)](https://ollama.com/)
 
 ### GitHub activity
 
